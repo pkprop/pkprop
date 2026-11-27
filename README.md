@@ -16,27 +16,17 @@
 
 </div>
 
-## Contributions, as a night-view city
-
 <div align="center">
 
 <img src="profile-night-view.svg?v=1" alt="3D contribution city, refreshed daily" width="100%" />
 
 </div>
+<div align="center">
 
-## Projects
+<img src="projects.svg?v=1" alt="3D contribution city, refreshed daily" width="100%" />
 
-| Project | What it is | Built with |
-| --- | --- | --- |
-| [**IndexMyself.com**](https://indexmyself.com) | Free professional portfolio platform for personal branding. Founder, launched 2024. | — |
-| [**EMAS**](https://indexmyself.com) | Phone-based emergency alerts that work through the app alone, with no wearable. Founder, pre-launch. | AdonisJS 7, REST APIs |
-| **AI Voice Chat** | Voice-driven chat app with speech-to-text (ElevenLabs) and voice activity detection. | Voice AI, STT, VAD |
-| **Sales CRM** | Leads, customers and follow-ups for sales teams. | React.js, REST APIs |
-| [**Nextbuying.in**](https://nextbuying.in) | eCommerce: listings and filters, dynamic search, order tracking, admin dashboard, payments, coupons, returns. | React.js, Node.js, MySQL |
-| [**Hiscraves.com**](https://hiscraves.com) | Online apparel store for men, women and children. | Laravel, React.js, MySQL |
-| **JIT Order Processing** | Just-in-time order processing for a manufacturing facility. | Node.js, MongoDB, Algolia |
+</div>
 
-## Let's connect
 
 <div align="center">
 
