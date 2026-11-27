@@ -42,7 +42,7 @@
 
 <div align="center">
 
-<img src="assets/connect.svg?v=1" alt="Say hi: email, LinkedIn, GitHub, IndexMyself." width="100%" />
+<img src="connect.svg?v=1" alt="Say hi: email, LinkedIn, GitHub, IndexMyself." width="100%" />
 
 </div>
 
